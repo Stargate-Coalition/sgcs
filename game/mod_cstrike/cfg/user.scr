@@ -1,0 +1,177 @@
+// NOTE:  THIS FILE IS AUTOMATICALLY REGENERATED, 
+//DO NOT EDIT THIS HEADER, YOUR COMMENTS WILL BE LOST IF YOU DO
+// User options script
+//
+// Format:
+//  Version [float]
+//  Options description followed by 
+//  Options defaults
+//
+// Option description syntax:
+//
+//  "cvar" { "Prompt" { type [ type info ] } { default } }
+//
+//  type = 
+//   BOOL   (a yes/no toggle)
+//   STRING
+//   NUMBER
+//   LIST
+//
+// type info:
+// BOOL                 no type info
+// NUMBER       min max range, use -1 -1 for no limits
+// STRING       no type info
+// LIST          delimited list of options value pairs
+//
+//
+// default depends on type
+// BOOL is "0" or "1"
+// NUMBER is "value"
+// STRING is "value"
+// LIST is "index", where index "0" is the first element of the list
+
+
+// Half-Life User Info Configuration Layout Script (stores last settings chosen, too)
+// File generated:  Fri Feb  6 19:03:02 AM
+//
+//
+// Cvar	-	Setting
+
+VERSION 1.0
+
+DESCRIPTION INFO_OPTIONS
+{
+	"mp_decals"
+	{
+		"#Valve_Multiplayer_Decal_Limit"
+		{ NUMBER 0 4096 }
+		{ "200" }
+	}
+
+	"cl_righthand"
+	{
+		"#Cstrike_Weapon_Alignment"
+		{
+			LIST
+			"#Cstrike_Left_Handed" "0"
+			"#Cstrike_Right_Handed" "1"
+		}
+		{ "1" }
+	}
+
+	"cl_clanid"
+	{
+		"Clan Tag"
+		{
+			LIST
+			"#Cstrike_ClanTag_None" "0"
+			"ESL (ESL)" "184"
+			"SGTLS (Stargate : The Last Stand)" "15203"
+			"[🇷🇺] (Russian Steam Community)" "29772"
+			"[Wankil.fr] (Wankil Studio)" "778773"
+			"[HooperFr] (Communauté du hooper)" "1317434"
+			"N&NPC [Fr] (Nord & Nord-Pas-de-Calais)" "2178709"
+			"Bunyun Army (Bunyun Army)" "3213050"
+			"NSCB (The New Steam Community Beta)" "3949340"
+			"SGTLSCOM (SGTLS.com)" "3997715"
+			"bigpic (Big Picture)" "4056139"
+			"CmMkt (Steam Community Market)" "4312225"
+			"SteamBeta (Steam Client Beta)" "4397053"
+			" (PAYDAY 2)" "4458711"
+			"VIRTUAL.Fan (Virtual Victory Community public group)" "4619032"
+			"STCards (Steam Trading Cards Group)" "4755837"
+			"*SGTLScom* (SGTLS.com - Official Community Server)" "4777595"
+			"NexusNation (NexusNation)" "4786260"
+			"[SGTLS] (GATE TO SGTLS)" "4869361"
+			"Artichaut (La Communauté de L'Artichaut)" "4883979"
+			"SteamFam (Steam Family Sharing)" "5115552"
+			"Steam U (Steam Universe)" "5151157"
+			"TrilluXe (TrilluXe)" "5154531"
+			"BOXR.GG - (boxrs)" "5222314"
+			"homestream (Steam Remote Play)" "5274870"
+			"FamilyView (Steam Family View)" "5378431"
+			"SteamMu (Steam Music)" "5590657"
+			"DuFF VoD (ChrisDuff VOD)" "5655091"
+			"rusingame (inGame [Moscow])" "5739218"
+			"fgdfgdfgd (Sparkles Gathers!)" "5843339"
+			"GSqaD (TheGhillieSqad)" "6044924"
+			"ConVars.com (CS:GO Case Simulator)" "6092530"
+			"Sparkles! (Sparkles Ninjas!)" "6612107"
+			"STORM°°° (Communauté StorM Gaming)" "6927474"
+			"focsbet (focs' betting advice)" "6987194"
+			"VaporGamers! (VaporGamers)" "7090848"
+			"BDTK ' (BloodTrackers)" "7221140"
+			"🇧🇾 (БЕЛАРУСЬ)" "7298501"
+			"[U420] (ULTIMATEMALE420 Friends Group)" "8140873"
+			"RBDTK (ReturnBDTK)" "8310322"
+			"*P&T* (*POUTINE&T-REX*)" "8557895"
+			"UResort (Unity Resort)" "9890229"
+			"PFCo' (PunkyFonkyCom')" "11057664"
+			"TeamWiPR (Abonné de WiPR)" "11951300"
+			"BeneluxZONE (BeneluxZone.eu)" "22059942"
+			"E1aBC (Everyone's a Banana Community)" "23325559"
+			"SNT⠀ (Style and Technik)" "25667654"
+			"Wallensteinツ (WallensteinGaming)" "28516547"
+			"CostaG4mer | (Costa Gamer Fãs)" "31294406"
+			"-chema- (Chema Team)" "34572093"
+		}
+		{ "0" }
+	}
+
+	"cl_autowepswitch"
+	{
+		"#Cstrike_Automatic_Weapon_Switch"
+		{ BOOL }
+		{ "0" }
+	}
+
+	"hud_centerid"
+	{
+		"#Valve_Center_Player_Names"
+		{ BOOL }
+		{ "1" }
+	}
+
+	"cl_autohelp"
+	{
+		"#Cstrike_AutoHelp"
+		{ BOOL }
+		{ "1" }
+	}
+
+	"cl_c4progressbar"
+	{
+		"#Cstrike_C4ProgressBar"
+		{ BOOL }
+		{ "1" }
+	}
+
+	"cl_c4dynamiclight"
+	{
+		"#Cstrike_C4Dlight"
+		{ BOOL }
+		{ "1" }
+	}
+
+	"cl_new_impact_effects"
+	{
+		"#Cstrike_ParticleImpacts"
+		{ BOOL }
+		{ "1" }
+	}
+
+	"hud_takesshots"
+	{
+		"#game_takesshots"
+		{ BOOL }
+		{ "0" }
+	}
+
+	"cl_disablehtmlmotd"
+	{
+		"#Valve_DisableHTMLMOTD"
+		{ BOOL }
+		{ "0" }
+	}
+
+}
